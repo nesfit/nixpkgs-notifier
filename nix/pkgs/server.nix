@@ -10,7 +10,7 @@
         src = ../..;
         subPackages = [ "cmd/server" ];
 
-        vendorHash = "sha256-5FEeJRmoEp5yVPwRrLjf7XuBy1NHKwdH/Um+GTAkPqI=";
+        vendorHash = "sha256-HgSTINlSN45sQS4Y/Sm0QgWaflhaAUtL1AUo/V17R+Y=";
 
         nativeBuildInputs = [ pkgs.templ ];
 
